@@ -1,4 +1,4 @@
-ITGK Punit, oversikt:
+ITGK Unit, oversikt:
 
 Dette repoet inneholder reviderte oppgaver til [TDT4110](https://www.ntnu.no/studier/emner/TDT4110#tab=omEmnet)- Informasjonsteknologi, grunnkurs. Oppgavene er reviderte til å tilnærme seg en TDD-måte, med to separate filer per oppgave. En for testmetodene, og en som inneholder selve programmet, befolket med skjelettmetoder som testfilen kan kalle på.
 
