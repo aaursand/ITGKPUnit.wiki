@@ -1,6 +1,6 @@
 # ITGK Unit, oversikt:
 
-Dette repoet inneholder reviderte oppgaver til [TDT4110](https://www.ntnu.no/studier/emner/TDT4110#tab=omEmnet)- Informasjonsteknologi, grunnkurs. Oppgavene er reviderte til å tilnærme seg en TDD-måte, med to separate filer per oppgave. En for testmetodene, og en som inneholder selve programmet, befolket med skjelettmetoder som testfilen kan kalle på.
+Dette repoet inneholder reviderte oppgaver til [TDT4110](https://www.ntnu.no/studier/emner/TDT4110#tab=omEmnet)- Informasjonsteknologi, grunnkurs. Oppgavene er reviderte til å tilnærme seg en (Test driven development)TDD-måte, med to separate filer per oppgave. En for testmetodene, og en som inneholder selve programmet, befolket med skjelettmetoder som testfilen kan kalle på.
 
 Testene er skrevet med bruk av de innebygde [Unit-testene](https://docs.python.org/3.6/library/unittest.html) i Python. Selve testene er inspirert av øvingsopplegget i TDT4100 - Objektorientert programmering, som tar i bruk et lignende system med testkode som studenter kan kjøre for å få godkjent øvingene. Studenter skal løse disse ved å løse oppgaven i oppgavefilen, for å så kjøre tester og eventuelt fikse feil eller krasj. Selve testmetodene tar for seg normale feil, og i noen tilfeller "edgecaser".
 
